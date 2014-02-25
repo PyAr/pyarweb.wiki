@@ -28,3 +28,21 @@ Sí, y son las siguientes:
 * Los docstrings tienen que ser de la forma """This is a docstring.""" osea, comenzar con mayúscula y terminar con un '.' al final. Casos como: """ this is a docstring.""" o """this is a docstring.""" o """This is a docstring""" no son válidos.
 
 * No usar tabulador, configurar la identación a 4 espacios.
+
+#### Inquietud: 
+Como arranco / instalo el proyecto en mi máquina?
+
+#### Respuesta: 
+Debes tener instalado virtualenvwrapper y:
+
+1. Crear un nuevo environment, ej: mkvirtualenv pyarweb
+
+2. Clonar el repo y trabajar en TU branch
+
+2. instalar las dependencias, ej: pip install -r ./requirements.txt
+
+3. python manage.py syncdb
+
+4. python manage.py runserver
+
+5. Visitar con tu browser http://localhost:8000  y listo!
