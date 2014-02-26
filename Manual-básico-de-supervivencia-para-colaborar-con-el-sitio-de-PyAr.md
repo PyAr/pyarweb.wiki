@@ -30,6 +30,20 @@ Sí, y son las siguientes:
 * No usar tabulador, configurar la identación a 4 espacios.
 
 #### Inquietud: 
+Hay alguna 'normalización' respect de como escribir las urls en el archivo urls.py?
+
+#### Respuesta: 
+Sí, las reglas son como ejemplo, para una app de 'news':
+
+* Para listar todas las noticias: /news
+
+* Para agregar una nueva noticia: /news/add
+
+* Para editar una noticia: /news/:id/edit
+
+* Para borrar una noticia: /news:id/delete
+
+#### Inquietud: 
 Como arranco / instalo el proyecto en mi máquina?
 
 #### Respuesta: 
