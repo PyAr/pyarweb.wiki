@@ -41,7 +41,7 @@ Sí, las reglas son como ejemplo, para una app de 'news':
 
 * Para editar una noticia: /news/:id/edit
 
-* Para borrar una noticia: /news:id/delete
+* Para borrar una noticia: /news/:id/delete
 
 #### Inquietud: 
 Como arranco / instalo el proyecto en mi máquina?
