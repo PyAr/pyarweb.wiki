@@ -44,19 +44,35 @@ Sí, las reglas son como ejemplo, para una app de 'news':
 * Para borrar una noticia: /news/:id/delete
 
 #### Inquietud: 
+Funciona el sitio con <= Python 2.7?
+
+#### Respuesta: 
+NO
+
+#### Inquietud: 
+Funciona el sitio con >= Python 3.3?
+
+#### Respuesta: 
+SI! :D
+
+
+#### Inquietud: 
 Como arranco / instalo el proyecto en mi máquina?
 
 #### Respuesta: 
-Debes tener instalado virtualenvwrapper y:
 
-1. Crear un nuevo environment, ej: mkvirtualenv pyarweb
+0. Asegurese de tener >= Python 3.3 instalado
 
-2. Clonar el repo y trabajar en TU branch
+1. Debe crear un nuevo entorno virtual, ej: pyvenv ~/.virtualenvs/pyarweb
 
-2. instalar las dependencias, ej: pip install -r ./requirements.txt
+2. Activar tu entorno, ej: source ~/.virtualenvs/pyarweb/bin/activate
 
-3. python manage.py syncdb
+3. Clonar el repo y trabajar en TU branch
 
-4. python manage.py runserver
+4. instalar las dependencias, ej: pip install -r ./requirements.txt
 
-5. Visitar con tu browser http://localhost:8000  y listo!
+5. python manage.py syncdb
+
+6. python manage.py runserver
+
+7. Visitar con tu browser http://localhost:8000  y listo!
