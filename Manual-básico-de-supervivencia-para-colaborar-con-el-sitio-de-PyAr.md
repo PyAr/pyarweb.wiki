@@ -21,7 +21,7 @@ Pusieron reglas respecto de como 'programar'? Ej, idioma de las variables, comen
 #### Respuesta: 
 Sí, y son las siguientes:
 
-* El código debe ser pep8 válido. Recomendamos IDEs como Ninja-Ide o fisa-vim que pueden ayudarte a escribir código y marcarte cuando no estas cumpliendo pep8.
+* El código debe ser pep8 válido. Recomendamos IDEs como [Ninja-IDE](http://ninja-ide.org/) o [fisa-vim](https://github.com/fisadev/fisa-vim-config) que pueden ayudarte a escribir código y marcarte cuando no estas cumpliendo [pep8](https://www.python.org/dev/peps/pep-0008).
 
 * Los nombres de variables comentarios y docstrings son en ingles.
 
@@ -75,4 +75,4 @@ Como arranco / instalo el proyecto en mi máquina?
 
 6. python manage.py runserver
 
-7. Visitar con tu browser http://localhost:8000  y listo!
+7. Visitar con tu browser [http://localhost:8000](http://localhost:8000)  y listo!
