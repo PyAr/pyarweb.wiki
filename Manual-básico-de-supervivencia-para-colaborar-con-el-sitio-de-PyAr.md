@@ -15,6 +15,8 @@ pasos que debes seguir son:
 
 5. Si tenes problemas usando github, no dudes en preguntar en la lista o pedir ayuda por IRC.
 
+***
+
 #### Inquietud: 
 Pusieron reglas respecto de como 'programar'? Ej, idioma de las variables, comentarios, etc ...
 
@@ -28,6 +30,8 @@ Sí, y son las siguientes:
 * Los docstrings tienen que ser de la forma """This is a docstring.""" osea, comenzar con mayúscula y terminar con un '.' al final. Casos como: """ this is a docstring.""" o """this is a docstring.""" o """This is a docstring""" no son válidos.
 
 * No usar tabulador, configurar la identación a 4 espacios.
+
+***
 
 #### Inquietud: 
 Hay alguna 'normalización' respect de como escribir las urls en el archivo urls.py?
@@ -43,11 +47,15 @@ Sí, las reglas son como ejemplo, para una app de 'news':
 
 * Para borrar una noticia: /news/:id/delete
 
+***
+
 #### Inquietud: 
 Funciona el sitio con <= Python 2.7?
 
 #### Respuesta: 
 NO
+
+***
 
 #### Inquietud: 
 Funciona el sitio con >= Python 3.3?
@@ -55,6 +63,7 @@ Funciona el sitio con >= Python 3.3?
 #### Respuesta: 
 SI! :D
 
+***
 
 #### Inquietud: 
 Como arranco / instalo el proyecto en mi máquina?
