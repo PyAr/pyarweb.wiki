@@ -5,7 +5,7 @@ Soy nuevo, quiero colaborar pero nunca trabajé en equipo, menos con github!
 Bienvenido y muchas gracias por querer contribuir! No hay problema, los
 pasos que debes seguir son:
 
-1. Escoge una tarea que creas puedes hacer del 'issue tracker': https://github.com/samuelbustamante/pyarweb/issues . Vas a ver que están clasificadas por el tipo de tarea que es (programación, html, css, etc) y un estimado de cuan 'dificil' es la tarea.
+1. Escoge una tarea que creas puedes hacer del 'issue tracker': https://github.com/PyAr/pyarweb/issues . Vas a ver que están clasificadas por el tipo de tarea que es (programación, html, css, etc) y un estimado de cuan 'dificil' es la tarea.
 
 2. Comenta la tarea que has escogido diciendo que tu seras la heroica persona en llevar a cabo la misión.
 
@@ -62,26 +62,3 @@ Funciona el sitio con >= Python 3.3?
 
 #### Respuesta: 
 SI! :D
-
-***
-
-#### Inquietud: 
-Como arranco / instalo el proyecto en mi máquina?
-
-#### Respuesta: 
-
-0. Asegurese de tener >= Python 3.3 instalado
-
-1. Debe crear un nuevo entorno virtual, ej: pyvenv ~/.virtualenvs/pyarweb
-
-2. Activar tu entorno, ej: source ~/.virtualenvs/pyarweb/bin/activate
-
-3. Clonar el repo y trabajar en TU branch
-
-4. instalar las dependencias, ej: pip install -r ./requirements.txt
-
-5. python manage.py syncdb
-
-6. python manage.py runserver
-
-7. Visitar con tu browser [http://localhost:8000](http://localhost:8000)  y listo!
