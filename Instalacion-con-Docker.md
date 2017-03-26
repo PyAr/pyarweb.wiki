@@ -28,7 +28,7 @@ Un usuario administrador `admin` con password `admin` ya debería estar cargado.
 De ahora en más, para ejecutar comandos dentro del container debés precederlos con `docker-compose run web`.
 Por ejemplo, para entrar en el shell de django, ejecutá:
 
-      $ docker-compose run web python3 manage.py shell
+        $ docker-compose run web python3 manage.py shell
 
 También podés ejecutar `docker-compose run web bash` y directamente *pasarte* a la consola bash del
 contenedor
