@@ -1,4 +1,4 @@
-Debes tener Python 3.4 o superior, no hay compatibilidad con Python 2.
+Debes tener Python 3.4 (no hay compatibilidad con Python 2 ni 3.5).
 
 1. Debes crear un nuevo virtualenv.
 
@@ -52,19 +52,13 @@ e instalalo con el `python3` de tu virtualenv. Luego de instalar setuptools hace
 4. Instalar librerías de desarrollo.
 
     ```
-    $ sudo apt-get install python3-dev libxml2-dev libxslt1-dev zlib1g-dev
+    $ sudo apt-get install python3-dev libxml2-dev libxslt1-dev zlib1g-dev libffi-dev
     ```
 
 5. Instalar las dependencias.
 
     ```
     $ pip3 install -r ./requirements.txt
-    ```
-
-6. Instalar Redis
-
-    ```
-    $ sudo apt-get install redis-server
     ```
 
 ## Correr Servicios:
@@ -75,24 +69,8 @@ e instalalo con el `python3` de tu virtualenv. Luego de instalar setuptools hace
     $ python manage.py migrate
     ```
 
-2. Correr Celery para Planeta PyAr:
-
-  2. Correr Celery (usando el comando dentro de tu virtualenv)
+2. Correr el servidor de desarrollo:
 
     ```
-    $ python manage.py celery -A pyarweb worker --beat --autoreload --loglevel=INFO
-    ```
-
-3. Correr el servidor de desarrollo:
-
-    En Vagrant:
-
-    ```
-    $ python3 manage.py runserver 0.0.0.0:8000
-    ```
-
-    En local:
-
-    ```
-    $ python3 manage.py runserver
+    $ python manage.py runserver
     ```
