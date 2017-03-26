@@ -15,7 +15,7 @@
 
 3. Inicializá la base de datos.
 
-      $ docker-compose run web ./initialize.sh
+        $ docker-compose run web ./initialize.sh
 
 
 4. Levantá los servicios
