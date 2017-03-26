@@ -7,7 +7,7 @@ aplicación.
 Todas las contribuciones son mas que bienvenidas, pero para empezar a
 contribuir (con código) estos serían los siguientes pasos:
 
-1. Lee el archivo [`CONTRIBUTING.md`](CONTRIBUTING.md) para entender cómo
+1. Lee el archivo [`CONTRIBUTING.md`](https://github.com/PyAr/pyarweb/blob/dev/CONTRIBUTING.md) para entender cómo
 funciona git, git-flow y tener una calidad mínima del código
 
 2. Recuerda hacer tests! (en lo posible) de los cambios que hagas, si bien la
