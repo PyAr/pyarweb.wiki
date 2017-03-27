@@ -30,5 +30,6 @@ contenedor
 5. Ejecutar tests. 
 
 Siempre antes de hacer push probá tus tests y valida pep8 ejecutando:
+
         $ docker-compose run --rm web flake8
         $ docker-compose run --rm web python3 manage.py shell
