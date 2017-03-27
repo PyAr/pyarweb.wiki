@@ -6,15 +6,16 @@
 
 2. Hacé un fork y cloná el proyecto localmente.
 
+No hace falta buildear la imagen porque ya tenemos una que se construye automáticamente en https://hub.docker.com/r/pyar/pyarweb/
 
-3. Inicializá la base de datos.
+3. Inicializá la base de datos y crear superuser.
 
         $ docker-compose run --rm web ./initialize.sh
 
 
 4. Levantá los servicios
 
-        $ docker-compose up -d
+        $ make start
 
 ¡Listo! Visitá la dirección [`http://localhost:8000`](http://localhost:8000) para ver el sitio.
 
@@ -22,7 +23,11 @@
 De ahora en más, para ejecutar comandos dentro del container debés precederlos con `docker-compose run web`.
 Por ejemplo, para entrar en el shell de django, ejecutá:
 
-        $ docker-compose run --rm web python3 manage.py shell
+        $ make dockershell
+
+O el shell de django
+    
+        $ make shell_plus
 
 También podés ejecutar `docker-compose run web bash` y directamente *pasarte* a la consola bash del
 contenedor
@@ -31,5 +36,4 @@ contenedor
 
 Siempre antes de hacer push probá tus tests y valida pep8 ejecutando:
 
-        $ docker-compose run --rm web flake8
-        $ docker-compose run --rm web python3 manage.py shell
+        $ make test
