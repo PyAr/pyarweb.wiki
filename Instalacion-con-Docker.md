@@ -37,3 +37,9 @@ contenedor
 Siempre antes de hacer push probá tus tests y valida pep8 ejecutando:
 
         $ make test
+
+6. Actualizar la imagen de Docker.
+
+La imagen de docker se genera automaticamente con cada commit en `dev`. Para tener la últimava versión hay que ejecutar:
+
+        $ docker-compose pull
