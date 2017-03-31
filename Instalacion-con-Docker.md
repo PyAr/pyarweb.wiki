@@ -21,16 +21,19 @@ No hace falta buildear la imagen porque ya tenemos una que se construye automát
 
 
 De ahora en más, para ejecutar comandos dentro del container debés precederlos con `docker-compose run web`.
-Por ejemplo, para entrar en el shell de django, ejecutá:
+Por ejemplo, para *pasarte* a la consola bash del contenedor, ejecutá:
+
+        $ docker-compose run web bash
+
+Para simplificar el trabajo armamos un Makefile con varioas alias.
+
+Para tener un shell bash dentro del container:
 
         $ make dockershell
 
 O el shell de django
     
         $ make shell_plus
-
-También podés ejecutar `docker-compose run web bash` y directamente *pasarte* a la consola bash del
-contenedor
 
 5. Ejecutar tests. 
 
@@ -40,6 +43,6 @@ Siempre antes de hacer push probá tus tests y valida pep8 ejecutando:
 
 6. Actualizar la imagen de Docker.
 
-La imagen de docker se genera automaticamente con cada commit en `dev`. Para tener la últimava versión hay que ejecutar:
+La imagen de Docker se genera automáticamente con cada commit en `dev`. Para tener la última versión hay que ejecutar:
 
         $ docker-compose pull
