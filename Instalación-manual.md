@@ -4,24 +4,24 @@ Debes tener Python  >= 3.4 (no hay compatibilidad con Python 2).
 
 ### 1. Debes crear un nuevo virtualenv.
 
-  	* Usando *pyvenv*
+* Usando *pyvenv*
 
-      ```
-	    $ pyvenv3-3 pyarweb
-      ```
+    ```bash
+    $ pyvenv3-3 pyarweb
+    ```
 
-    * Usando *virtualenvwrapper*
+* Usando *virtualenvwrapper*
 
-      ```
-      $ export VIRTUALENV_PYTHON=/usr/bin/python3
-      $ mkvirtualenv pyarweb
-      ```
+    ```bash
+    $ export VIRTUALENV_PYTHON=/usr/bin/python3
+    $ mkvirtualenv pyarweb
+    ```
 
-    * Usando *virtualenv*
+* Usando *virtualenv*
 
-      ```
-      $ virtualenv -p /usr/bin/python3.4 pyarweb
-      ```
+    ```bash
+    $ virtualenv -p /usr/bin/python3.4 pyarweb
+    ```
 
 
 ### 2. Activas tu virtualenv.
@@ -48,15 +48,15 @@ Debes tener Python  >= 3.4 (no hay compatibilidad con Python 2).
 
 Descarga el .tar.gz desde https://pypi.python.org/pypi/setuptools e instalalo con el `python3` de tu virtualenv. Luego de instalar setuptools hacer:
 
-    ```
-    $ easy_install-3.3 pip
-    ```
+```
+$ easy_install-3.3 pip
+```
 
 ### 4. Instalar librerías de desarrollo.
 
-    ```
-    $ sudo apt-get install python3-dev libxml2-dev libxslt1-dev zlib1g-dev libffi-dev
-    ```
+```
+$ sudo apt-get install python3-dev libxml2-dev libxslt1-dev zlib1g-dev libffi-dev
+```
 
 ### 5. Instalar las dependencias.
 
@@ -68,15 +68,15 @@ $ pip3 install -r ./dev_requirements.txt
 
 ### 1. Sincronizar BD con los modelos:
 
-    ```
-    $ python manage.py migrate
-    ```
+```
+$ python manage.py migrate
+```
 
 ### 2. Correr el servidor de desarrollo:
 
-    ```
-    $ python manage.py runserver
-    ```
+```
+$ python manage.py runserver
+```
 
 # Settings locales:
 
