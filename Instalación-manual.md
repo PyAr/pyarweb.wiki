@@ -60,9 +60,9 @@ Descarga el .tar.gz desde https://pypi.python.org/pypi/setuptools e instalalo co
 
 ### 5. Instalar las dependencias.
 
-    ```
-    $ pip3 install -r ./requirements.txt
-    ```
+```
+$ pip3 install -r ./dev_requirements.txt
+```
 
 # Correr Servicios:
 
