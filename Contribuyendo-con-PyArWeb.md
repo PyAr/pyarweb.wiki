@@ -14,8 +14,8 @@ funciona git, git-flow y tener una calidad mínima del código
 base de tests en este momento no es muy grande es algo que estaremos intentando
 cambiar
 
-3. Una vez tengas todo revisado haz un pull request a este proyecto
-https://github.com/PyAr/pyarweb/ y haz referencia al issue.
+3. Una vez tengas todo revisado haz un pull request al branch `master` de este proyecto
+https://github.com/PyAr/pyarweb/ , haciendo referencia al issue.
 
 Una vez tu pull request sea aprobado tu código pasará a la inmortalidad de
 PyAr :)
